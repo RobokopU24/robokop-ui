@@ -1,0 +1,80 @@
+name: Monorepo checks
+
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  frontend:
+    name: App frontend
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: app-frontend
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: app-frontend/package-lock.json
+      - run: npm ci --legacy-peer-deps
+      - run: npm run lint
+      - run: npm run format:check
+      - run: npm run build
+
+  query-graph:
+    name: Query graph
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: packages/query-graph/package-lock.json
+      - run: npm ci
+        working-directory: packages/query-graph
+      - run: npm run build
+        working-directory: packages/query-graph
+      - run: npm test
+        working-directory: packages/query-graph
+
+  backend:
+    name: App backend
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: app-backend
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: app-backend/package-lock.json
+      - run: npm ci
+      - run: npx prisma generate --schema=prisma/schema.prisma
+      - run: npm run lint
+      - run: npm run format:check
+      - run: npm run build
+
+  container:
+    name: Frontend container build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: docker/setup-buildx-action@v4
+      - uses: docker/build-push-action@v7
+        with:
+          context: ./app-frontend
+          file: app-frontend/Dockerfile
+          push: false
+          cache-from: type=gha,scope=frontend-check
+          cache-to: type=gha,scope=frontend-check,mode=max

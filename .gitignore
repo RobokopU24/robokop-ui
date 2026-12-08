@@ -28,3 +28,6 @@ vite-report.html
 *.njsproj
 *.sln
 *.sw?
+
+# Vite dependency cache
+.vite/

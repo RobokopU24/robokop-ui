@@ -1,0 +1,279 @@
+{
+  "binding-db": [
+    "https://stars.renci.org/var/plater/bl-3.5.4/BINDING_Automat/6ff4faf347a97f7f/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/BINDING_Automat/711f33bcebbef313/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/BINDING_Automat/57e22a8a314b0df8/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/BINDING_Automat/a2be7202f6e0e329/",
+    "https://stars.renci.org/var/plater/bl-4.2.1/BINDING_Automat/9164067231dc9b8c/",
+    "https://stars.renci.org/var/plater/graphs/BINDING_Automat/91b19a479da83ddb/"
+  ],
+  "Baseline_Nonredundant": [
+    "https://stars.renci.org/var/plater/graphs/Baseline_Nonredundant/829d9347d0e98317/"
+  ],
+  "Baseline": [
+    "https://stars.renci.org/var/plater/bl-3.2.1/Baseline/fe75fc53ab04c2c1/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/Baseline/3b79f92f407b3c18/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/Baseline/45ad433a7703bb1b/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/Baseline/af9aff2e76498b60/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/Baseline/c22e87c3316bb5f4/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/Baseline/c85e5d9e127fe33f/",
+    "https://stars.renci.org/var/plater/bl-4.2.1/Baseline/cf07189451b3c7b6/",
+    "https://stars.renci.org/var/plater/graphs/Baseline/cb801b69dee209fb/"
+  ],
+  "Biolink_Automat": [
+    "https://stars.renci.org/var/plater/bl-3.2.1/Biolink_Automat/11163199d3ca8a16/",
+    "https://stars.renci.org/var/plater/bl-3.2.1/Biolink_Automat/30c8c410e695ee67/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/Biolink_Automat/0fb5e8f1bc5475b2/"
+  ],
+  "cam-kp": [
+    "https://stars.renci.org/var/plater/bl-3.2.1/CAMKP_Automat/766ee0e72d9016ef/",
+    "https://stars.renci.org/var/plater/bl-3.2.1/CAMKP_Automat/e1e077b414ee7730/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/CAMKP_Automat/8c9d1818574bcf4a/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/CAMKP_Automat/ded8cfcdee598475/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/CAMKP_Automat/e553a5174c60a698/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/CAMKP_Automat/974c4a7f23f1088a/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/CAMKP_Automat/dfdb15b2ecef5629/",
+    "https://stars.renci.org/var/plater/bl-4.2.1/CAMKP_Automat/e92bd7b217535f2d/",
+    "https://stars.renci.org/var/plater/graphs/CAMKP_Automat/349f328cbccbb78f/"
+  ],
+  "cebs": ["https://stars.renci.org/var/plater/bl-4.2.6/CEBS_Automat/6a77f858e1b9852c/"],
+  "COHD_Automat": [
+    "https://stars.renci.org/var/plater/bl-4.2.1/COHD_Automat/8ebe848c557cff42/",
+    "https://stars.renci.org/var/plater/graphs/COHD_Automat/c5dbcc677cd94de2/"
+  ],
+  "ctd": [
+    "https://stars.renci.org/var/plater/bl-3.2.1/CTD_Automat/6130739db89d2215/",
+    "https://stars.renci.org/var/plater/bl-3.2.1/CTD_Automat/b95856ba1051bfc2/",
+    "https://stars.renci.org/var/plater/bl-3.2.1/CTD_Automat/eb067a5f55c8a4dd/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/CTD_Automat/20d3dfad16037510/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/CTD_Automat/3d3553d73a030b29/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/CTD_Automat/50cb84a1eeeb4c06/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/CTD_Automat/8b5f74462c4179ca/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/CTD_Automat/eda0aac356d7db73/",
+    "https://stars.renci.org/var/plater/bl-4.2.1/CTD_Automat/f92c663160ec5e36/",
+    "https://stars.renci.org/var/plater/graphs/CTD_Automat/501d914abb7c8d45/"
+  ],
+  "CTKP_Automat": ["https://stars.renci.org/var/plater/bl-4.2.1/CTKP_Automat/3a11bc62b676c6aa/"],
+  "drugcentral": [
+    "https://stars.renci.org/var/plater/bl-3.2.1/DrugCentral_Automat/40591a308833c43a/",
+    "https://stars.renci.org/var/plater/bl-3.2.1/DrugCentral_Automat/deb87c2b73b99b98/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/DrugCentral_Automat/25acfc0e82d4f8c5/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/DrugCentral_Automat/a186a44d2f9578d9/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/DrugCentral_Automat/33887d252c2a0de4/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/DrugCentral_Automat/69dab8a3d7bce2f4/",
+    "https://stars.renci.org/var/plater/bl-4.2.1/DrugCentral_Automat/dec0617490b49c7a/",
+    "https://stars.renci.org/var/plater/graphs/DrugCentral_Automat/4d492047aa51f86f/"
+  ],
+  "EHR_Clinical_Connections_Automat": [
+    "https://stars.renci.org/var/plater/bl-4.2.1/EHR_Clinical_Connections_Automat/613242929fd651b8/"
+  ],
+  "gtex": [
+    "https://stars.renci.org/var/plater/bl-3.2.1/GTEx_Automat/44d871edeee74680/",
+    "https://stars.renci.org/var/plater/bl-3.2.1/GTEx_Automat/84a3ea1931622448/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/GTEx_Automat/069168a67b09b862/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/GTEx_Automat/d878cf6c8e891f3d/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/GTEx_Automat/7b82716a34a83ee2/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/GTEx_Automat/982fac378b629570/",
+    "https://stars.renci.org/var/plater/bl-4.2.1/GTEx_Automat/a6448b9092bb81a1/",
+    "https://stars.renci.org/var/plater/graphs/GTEx_Automat/2ad22865c5fb3c6a/"
+  ],
+  "gwas-catalog": [
+    "https://stars.renci.org/var/plater/bl-3.2.1/GWASCatalog_Automat/4781b79ceb253fb2/",
+    "https://stars.renci.org/var/plater/bl-3.2.1/GWASCatalog_Automat/d452d59852264c0e/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/GWASCatalog_Automat/368283ad08d634a9/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/GWASCatalog_Automat/7c0cb91e678a3d1f/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/GWASCatalog_Automat/1fe140b41b7349e8/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/GWASCatalog_Automat/6722acadeca463ef/",
+    "https://stars.renci.org/var/plater/bl-4.2.1/GWASCatalog_Automat/e30aceb322a33462/"
+  ],
+  "genome-alliance": [
+    "https://stars.renci.org/var/plater/bl-3.2.1/GenomeAllianceOrthologs_Automat/1791887a08de4654/",
+    "https://stars.renci.org/var/plater/bl-3.2.1/GenomeAllianceOrthologs_Automat/eeadb0cfeb83a973/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/GenomeAllianceOrthologs_Automat/52b222baedc80328/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/GenomeAllianceOrthologs_Automat/f713443719161796/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/GenomeAllianceOrthologs_Automat/85a6ce01fb7d2cbe/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/GenomeAllianceOrthologs_Automat/c9a10307ecbb5f09/",
+    "https://stars.renci.org/var/plater/bl-4.2.1/GenomeAllianceOrthologs_Automat/06e2a3c1eeea5251/",
+    "https://stars.renci.org/var/plater/graphs/GenomeAllianceOrthologs_Automat/72d362eb2cdea697/"
+  ],
+  "gtopdb": [
+    "https://stars.renci.org/var/plater/bl-3.2.1/GtoPdb_Automat/0e262e752794616a/",
+    "https://stars.renci.org/var/plater/bl-3.2.1/GtoPdb_Automat/e7d6b71aa6130b22/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/GtoPdb_Automat/52db0299e911237e/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/GtoPdb_Automat/570e405b674eb991/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/GtoPdb_Automat/b0048e5f6f14c0f7/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/GtoPdb_Automat/ebcf5d12e388cf70/",
+    "https://stars.renci.org/var/plater/bl-4.2.1/GtoPdb_Automat/0ea6074c824c2236/",
+    "https://stars.renci.org/var/plater/graphs/GtoPdb_Automat/09ba5a16136b957c/"
+  ],
+  "hgnc": [
+    "https://stars.renci.org/var/plater/bl-3.2.1/HGNC_Automat/ad7c2b796460e26d/",
+    "https://stars.renci.org/var/plater/bl-3.2.1/HGNC_Automat/b653a6fba39f722f/",
+    "https://stars.renci.org/var/plater/bl-3.2.1/HGNC_Automat/c161ca6a9005d5c4/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/HGNC_Automat/a49bc657186d2f87/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/HGNC_Automat/f9142ab64a9d5d7e/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/HGNC_Automat/012197dd15067551/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/HGNC_Automat/732252c3b81b9fa4/",
+    "https://stars.renci.org/var/plater/bl-4.2.1/HGNC_Automat/dee31cfce74e5944/",
+    "https://stars.renci.org/var/plater/graphs/HGNC_Automat/18d7d0e936fac5fe/"
+  ],
+  "hmdb": [
+    "https://stars.renci.org/var/plater/bl-3.2.1/HMDB_Automat/804f10a099251451/",
+    "https://stars.renci.org/var/plater/bl-3.2.1/HMDB_Automat/a55c31f14363380e/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/HMDB_Automat/9d9965bd2381d38b/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/HMDB_Automat/c31a890b052df047/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/HMDB_Automat/1eb8c128aaca7d16/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/HMDB_Automat/9bf6cb5142d79b7f/",
+    "https://stars.renci.org/var/plater/bl-4.2.1/HMDB_Automat/6715124699b6dbf0/",
+    "https://stars.renci.org/var/plater/graphs/HMDB_Automat/1ffe388752ed4727/"
+  ],
+  "hetio": [
+    "https://stars.renci.org/var/plater/bl-3.2.1/Hetio_Automat/b3ca6690f8b0b8e9/",
+    "https://stars.renci.org/var/plater/bl-3.2.1/Hetio_Automat/efb4e98b11761231/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/Hetio_Automat/1491072f27daadfc/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/Hetio_Automat/2e660b5a4be6569f/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/Hetio_Automat/35c7d6be215e8cc9/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/Hetio_Automat/4fa8f269b9eb8831/",
+    "https://stars.renci.org/var/plater/bl-4.2.1/Hetio_Automat/85a5f53e63150e1e/",
+    "https://stars.renci.org/var/plater/graphs/Hetio_Automat/3f3cddfca8a4691c/"
+  ],
+  "human-goa": [
+    "https://stars.renci.org/var/plater/bl-3.2.1/HumanGOA_Automat/8d70f9e595173d0f/",
+    "https://stars.renci.org/var/plater/bl-3.2.1/HumanGOA_Automat/b0d4edf034771ff0/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/HumanGOA_Automat/10cad49161e08033/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/HumanGOA_Automat/50dc16e17d5763eb/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/HumanGOA_Automat/73059966f266f5a8/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/HumanGOA_Automat/f4137b0fccd76fc1/",
+    "https://stars.renci.org/var/plater/bl-4.2.1/HumanGOA_Automat/06f107a4e9e8e547/",
+    "https://stars.renci.org/var/plater/graphs/HumanGOA_Automat/abbe9af6ff54da74/"
+  ],
+  "ICEES-KG_Automat": ["https://stars.renci.org/var/plater/bl-3.2.1/ICEES-KG_Automat/5-4-2023/"],
+  "intact": [
+    "https://stars.renci.org/var/plater/bl-3.2.1/IntAct_Automat/47923e95174e4f29/",
+    "https://stars.renci.org/var/plater/bl-3.2.1/IntAct_Automat/5055b5d916b9fb0d/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/IntAct_Automat/95bbc26a9a1f8fb2/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/IntAct_Automat/d204043214fd7f20/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/IntAct_Automat/2a79dda9d5bc2312/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/IntAct_Automat/590258263f89111d/",
+    "https://stars.renci.org/var/plater/bl-4.2.1/IntAct_Automat/e5b936f966a02c2c/",
+    "https://stars.renci.org/var/plater/graphs/IntAct_Automat/ec42fee770b73c4c/"
+  ],
+  "LitCoinSapBERT_without_umls": [
+    "https://stars.renci.org/var/plater/bl-3.5.4/LitCoinSapBERT_without_umls/a77b865266c6ed20/"
+  ],
+  "LitCoinSapBERT": [
+    "https://stars.renci.org/var/plater/bl-3.5.4/LitCoinSapBERT/f9f6590db639e5b7/"
+  ],
+  "LitCoin_without_umls_with_autocomplete": [
+    "https://stars.renci.org/var/plater/bl-3.5.4/LitCoin_without_umls_with_autocomplete/84c93d3e4a1d5d7a/"
+  ],
+  "LitCoin_without_umls": [
+    "https://stars.renci.org/var/plater/bl-3.5.4/LitCoin_without_umls/72e126dcb0028ec7/"
+  ],
+  "LitCoin": [
+    "https://stars.renci.org/var/plater/bl-3.5.4/LitCoin/1b694991ae94ce8c/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/LitCoin/adcb714a2ac7a6f9/"
+  ],
+  "MayTreatKP_Automat": [
+    "https://stars.renci.org/var/plater/bl-4.2.1/MayTreatKP_Automat/e8ecb00fe2898f82/"
+  ],
+  "MolePro_Automat": [
+    "https://stars.renci.org/var/plater/bl-4.2.0/MolePro_Automat/5135cb7081833d86/",
+    "https://stars.renci.org/var/plater/bl-4.2.1/MolePro_Automat/c8f64284fbeb81a9/"
+  ],
+  "OntologicalHierarchy_Automat": [
+    "https://stars.renci.org/var/plater/bl-3.2.1/OntologicalHierarchy_Automat/4b484d642f1164a5/"
+  ],
+  "panther": [
+    "https://stars.renci.org/var/plater/bl-3.2.1/PANTHER_Automat/3e790a43b7817525/",
+    "https://stars.renci.org/var/plater/bl-3.2.1/PANTHER_Automat/41742d795b6fde8e/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/PANTHER_Automat/bc372fa16b7f4d7e/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/PANTHER_Automat/bfb3978535ac7d5f/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/PANTHER_Automat/04726ca2b1148f20/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/PANTHER_Automat/399a2024b78947d3/",
+    "https://stars.renci.org/var/plater/bl-4.2.1/PANTHER_Automat/c0189f14ba41da6c/",
+    "https://stars.renci.org/var/plater/graphs/PANTHER_Automat/a39d2667617d6e69/"
+  ],
+  "pharos": [
+    "https://stars.renci.org/var/plater/bl-3.2.1/PHAROS_Automat/b57b54dc09054e1f/",
+    "https://stars.renci.org/var/plater/bl-3.2.1/PHAROS_Automat/b7ec4c82dd54f9d4/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/PHAROS_Automat/1a20bf45c2983099/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/PHAROS_Automat/6fb3d37e4c9e6d4d/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/PHAROS_Automat/45dab165ca92e24d/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/PHAROS_Automat/727a90a7317f97a8/",
+    "https://stars.renci.org/var/plater/bl-4.2.1/PHAROS_Automat/d3068b509bf17ff3/",
+    "https://stars.renci.org/var/plater/graphs/PHAROS_Automat/a6022ac51591a48b/"
+  ],
+  "reactome": [
+    "https://stars.renci.org/var/plater/bl-3.5.4/Reactome_Automat/d7df62d3266ae128/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/Reactome_Automat/fcc09b773f0cb846/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/Reactome_Automat/59c5f5859ca31e58/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/Reactome_Automat/c637a1b81cdf62da/",
+    "https://stars.renci.org/var/plater/bl-4.2.1/Reactome_Automat/07a8dc1cac1936b5/"
+  ],
+  "robokopkg": [
+    "https://stars.renci.org/var/plater/bl-3.2.1/RobokopKG/b0ed1e26f7f3726e/",
+    "https://stars.renci.org/var/plater/bl-3.2.1/RobokopKG/fea2a2951a8c18a3/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/RobokopKG/81b624e768dac7d1/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/RobokopKG/929354295ba7d43c/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/RobokopKG/6fce5de1f1332b19/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/RobokopKG/c5ec1f282158182f/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/RobokopKG/d6841128f7cc5191/",
+    "https://stars.renci.org/var/plater/bl-4.2.1/RobokopKG/4901b2bc764444ea/",
+    "https://stars.renci.org/var/plater/graphs/RobokopKG/6fe13d850fdbf89c/",
+    "https://stars.renci.org/var/plater/graphs/RobokopKG/f10f782cda309e98/"
+  ],
+  "string-db": [
+    "https://stars.renci.org/var/plater/bl-3.2.1/STRING-DB_Automat/3c38e09fe10970d3/",
+    "https://stars.renci.org/var/plater/bl-3.2.1/STRING-DB_Automat/5f825f8481bc10fe/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/STRING-DB_Automat/6d1da8f1689a8bac/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/STRING-DB_Automat/8b43900253975098/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/STRING-DB_Automat/6fe0eac4c12ee2b6/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/STRING-DB_Automat/8921aec4382a896c/",
+    "https://stars.renci.org/var/plater/bl-4.2.1/STRING-DB_Automat/4ca5a0ce557e2c18/",
+    "https://stars.renci.org/var/plater/graphs/STRING-DB_Automat/6a5d9e79a31500ec/"
+  ],
+  "textminingkp": [
+    "https://stars.renci.org/var/plater/bl-3.2.1/TMKP_Automat/e9168f8fd1192afa/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/TMKP_Automat/d14a28a2fa096e82/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/TMKP_Automat/e4eb87d37071ba87/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/TMKP_Automat/19817a8eab6dbd1c/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/TMKP_Automat/5536252253b1b2c6/",
+    "https://stars.renci.org/var/plater/bl-4.2.1/TMKP_Automat/2ae17047aa1b5f3c/",
+    "https://stars.renci.org/var/plater/graphs/TMKP_Automat/c6e319504bba0301/"
+  ],
+  "UbergraphRedundant_Automat": [
+    "https://stars.renci.org/var/plater/bl-3.2.1/UbergraphRedundant_Automat/4b41581778f020c3/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/UbergraphRedundant_Automat/439d05ca99a0dfcd/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/UbergraphRedundant_Automat/f6c87c92c433b5d7/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/UbergraphRedundant_Automat/470b86cde433f1fb/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/UbergraphRedundant_Automat/7a3f64b6368aad3c/",
+    "https://stars.renci.org/var/plater/bl-4.2.1/UbergraphRedundant_Automat/6ef8f8afb265d9c4/",
+    "https://stars.renci.org/var/plater/bl-4.2.1/UbergraphRedundant_Automat/e6b3204fd3a04413/",
+    "https://stars.renci.org/var/plater/graphs/UbergraphRedundant_Automat/9d6f487cccc834c1/"
+  ],
+  "ubergraph": [
+    "https://stars.renci.org/var/plater/bl-3.2.1/Ubergraph_Automat/03b828fdc97b68fe/",
+    "https://stars.renci.org/var/plater/bl-3.2.1/Ubergraph_Automat/7c9774947a4ae2fe/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/Ubergraph_Automat/835e9eef08d1d478/"
+  ],
+  "viral-proteome": [
+    "https://stars.renci.org/var/plater/bl-3.2.1/ViralProteome_Automat/4bb615511b97395a/",
+    "https://stars.renci.org/var/plater/bl-3.2.1/ViralProteome_Automat/631a7899574c1c60/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/ViralProteome_Automat/3231a2e6df3f3a2e/",
+    "https://stars.renci.org/var/plater/bl-3.5.4/ViralProteome_Automat/8a78ab9faf52b16d/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/ViralProteome_Automat/365c51354d2ed0cc/",
+    "https://stars.renci.org/var/plater/bl-4.2.1/ViralProteome_Automat/8ca116ae0bba6945/",
+    "https://stars.renci.org/var/plater/graphs/ViralProteome_Automat/be3a42b4b9d961a6/"
+  ],
+  "YobokopKG": [
+    "https://stars.renci.org/var/plater/bl-3.5.4/YobokopKG/258007f9ed3fb892/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/YobokopKG/40614106c036f010/"
+  ],
+  "icees-kg": [
+    "https://stars.renci.org/var/plater/bl-3.5.4/icees-kg/10-25-2023/",
+    "https://stars.renci.org/var/plater/bl-4.2.0/icees-kg/1.5.0/",
+    "https://stars.renci.org/var/plater/bl-4.2.1/icees-kg/1.5.0/",
+    "https://stars.renci.org/var/plater/bl-4.2.1/icees-kg/8-20-2024/"
+  ]
+}

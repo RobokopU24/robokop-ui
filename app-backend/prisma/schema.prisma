@@ -1,0 +1,191 @@
+generator client {
+  provider = "prisma-client-js"
+  binaryTargets = ["native", "linux-arm64-openssl-1.1.x", "debian-openssl-3.0.x"]
+}
+
+datasource db {
+  provider          = "postgresql"
+  url               = env("DATABASE_URL")
+  shadowDatabaseUrl = env("SHADOW_DATABASE_URL")
+}
+
+model User {
+  id                 String               @id @default(uuid())
+  email              String               @unique
+  createdAt          DateTime             @default(now())
+  name               String?
+  profilePicture     String?
+  roleId             Int
+  role               Roles                @relation(fields: [roleId], references: [id])
+  isActive           Boolean              @default(true)
+  savedQueries       SavedQuery[]
+  savedPrompts       SavedPrompt[]
+  WebAuthnCredential WebAuthnCredential[]
+}
+
+model SavedQuery {
+  id        String   @id @default(uuid())
+  userId    String
+  name      String?
+  query     Json
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model WebAuthnCredential {
+  id           String   @id @default(uuid())
+  userId       String
+  counter      Int      @default(0)
+  transports   String[]
+  createdAt    DateTime @default(now())
+  backedUp     Boolean  @default(false)
+  deviceType   String?
+  publicKey    String
+  credentialId String   @unique
+  updatedAt    DateTime @updatedAt
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+model ShareQuery {
+  id        String   @id @default(uuid())
+  query     Json
+  createdAt DateTime @default(now())
+  expiresAt DateTime @default(dbgenerated("now() + interval '1 week'"))
+
+  @@index([expiresAt])
+}
+
+model SavedPrompt {
+  id             String   @id @default(uuid())
+  userId         String   @map("user_id")
+  name           String
+  promptType     String   @map("prompt_type")
+  promptTemplate String   @map("prompt_template")
+  createdAt      DateTime @default(now()) @map("created_at")
+  updatedAt      DateTime @updatedAt @map("updated_at")
+  user           User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, promptType])
+  @@map("saved_prompts")
+}
+
+model DefaultPromptTemplate {
+  promptType     String   @id @map("prompt_type")
+  promptTemplate String   @map("prompt_template")
+  createdAt      DateTime @default(now()) @map("created_at")
+  updatedAt      DateTime @updatedAt @map("updated_at")
+
+  @@map("default_prompt_templates")
+}
+
+model sessions {
+  sid    String   @id(map: "session_pkey") @db.VarChar
+  sess   Json     @db.Json
+  expire DateTime @db.Timestamp(6)
+
+  @@index([expire], map: "IDX_session_expire")
+}
+
+model Features {
+  id           Int     @id @default(autoincrement())
+  featureId    String  @unique
+  featureName  String
+  description  String
+  isActive     Boolean @default(true)
+  rolesAllowed Roles[] @relation("FeatureRoles")
+
+  @@index([featureId])
+}
+
+model Roles {
+  id          Int        @id @default(autoincrement())
+  roleName    String     @unique
+  description String
+  isActive    Boolean    @default(true)
+  features    Features[] @relation("FeatureRoles")
+  users       User[]
+
+  @@index([roleName])
+}
+
+model DrugDiseasePair {
+  id          String  @id @default(uuid())
+  drugName    String  @map("drug_name")
+  drugId      String  @map("drug_id")
+  diseaseName String  @map("disease_name")
+  diseaseId   String  @map("disease_id")
+  score       Float
+  known       Boolean
+
+  @@index([drugName])
+  @@index([drugId])
+  @@index([diseaseName])
+  @@index([diseaseId])
+  @@index([score])
+  @@map("drug_disease_pairs")
+}
+
+model releases {
+  id              Int       @id @default(autoincrement())
+  tagName         String    @map("tag_name")
+  nodeId          String?   @map("node_id")
+  name            String?
+  body            String?
+  draft           Boolean   @default(false)
+  prerelease      Boolean   @default(false)
+  immutable       Boolean?
+  targetCommitish String?   @map("target_commitish")
+  htmlUrl         String?   @map("html_url")
+  url             String?
+  assetsUrl       String?   @map("assets_url")
+  uploadUrl       String?   @map("upload_url")
+  tarballUrl      String?   @map("tarball_url")
+  zipballUrl      String?   @map("zipball_url")
+  author          Json?
+  assets          Json?
+  mentionsCount   Int?      @map("mentions_count")
+  createdAt       DateTime? @map("created_at")
+  updatedAt       DateTime? @map("updated_at")
+  publishedAt     DateTime? @map("published_at")
+}
+
+model Citation {
+  id          String   @id @default(uuid())
+  paperId     String?  @unique @map("paper_id")
+  externalIds Json?    @map("external_ids")
+  url         String?
+  title       String
+  venue       String?
+  year        Int?
+  authors     Json?
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+
+  @@index([year])
+  @@index([venue])
+  @@map("citations")
+}
+
+model CitationCache {
+  id           Int      @id @default(autoincrement())
+  source       String   @unique
+  lastCachedAt DateTime @map("last_cached_at")
+  recordCount  Int?     @map("record_count")
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+
+  @@map("citation_cache")
+}
+
+model LlmModel {
+  id        Int     @id @default(autoincrement())
+  name      String
+  modelId   String  @unique @map("model_id")
+  isActive  Boolean @default(true) @map("is_active")
+  isDefault Boolean @default(false) @map("is_default")
+
+  @@index([modelId])
+  @@map("llm_models")
+}

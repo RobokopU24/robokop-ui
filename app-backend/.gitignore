@@ -1,0 +1,11 @@
+node_modules
+.env
+dist/
+.cache/
+src/explore/data/*
+!src/explore/data/explore.db
+*.pem
+.DS_Store
+
+# temp for feb 6 2026 release, remove when no longer in use
+/src/temp-graph-metadata/

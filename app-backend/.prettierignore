@@ -1,0 +1,13 @@
+node_modules
+.env
+dist
+coverage
+*.log
+
+# Data and generated assets
+src/explore/data
+src/temp-graph-metadata
+public/images
+
+# Prisma-generated migration SQL should remain untouched
+prisma/migrations
